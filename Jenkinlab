@@ -1,0 +1,15 @@
+pipeline {
+agent any
+stages {
+stage(compile) {
+steps {
+sj 'java helloworld.java'
+}
+}
+stage('run') {
+steps {
+sj'java=helloworld'
+}
+}
+}
+}
